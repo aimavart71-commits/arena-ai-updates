@@ -1,8 +1,8 @@
 {
-  "version": "1.0.437",
-  "version_code": 1000437,
+  "version": "1.0.442",
+  "version_code": 1000442,
   "package_name": "com.arenaai.mobile",
-  "apk_url": "https://github.com/aimavart71-commits/arena-ai-updates/releases/download/v1.0.437/app-release.apk",
-  "sha256": "4c20257742fecd8026ad5e0adc8688cd9e3354451475cc3ecde7aca7eab0d8c9",
-  "published_at_run": "51544227280"
+  "apk_url": "https://github.com/aimavart71-commits/arena-ai-updates/releases/download/v1.0.442/app-release.apk",
+  "sha256": "dda65139559a468ab044109ab9b2d15e44e4671875256f8bcbf970489b758cdb",
+  "published_at_run": "51557107539"
 }
